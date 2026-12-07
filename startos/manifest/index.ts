@@ -13,7 +13,7 @@ export const manifest = setupManifest({
   volumes: ['main'],
   images: {
     'adguard-home': {
-      source: { dockerTag: 'adguard/adguardhome:v1.0.0' },
+      source: { dockerTag: 'adguard/adguardhome:v1.0.2' },
       arch: ['x86_64', 'aarch64'],
     },
   },
