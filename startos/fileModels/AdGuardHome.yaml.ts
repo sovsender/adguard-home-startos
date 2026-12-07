@@ -21,6 +21,7 @@ const dnsShape = z.looseObject({
   port: z.literal(dnsPort).catch(dnsPort),
   trusted_proxies: z.array(z.string()).catch(['127.0.0.0/8', '::1/128']),
   bootstrap_dns: z.array(z.string()).catch([]),
+  allowed_clients: z.array(z.string()).catch([]),
 })
 
 const ignoredShape = z.looseObject({
@@ -35,7 +36,7 @@ const shape = z.looseObject({
   querylog: ignoredShape.catch(() => ignoredShape.parse({})),
   statistics: ignoredShape.catch(() => ignoredShape.parse({})),
   // Seeds a fresh file only; AdGuard Home migrates and rewrites it itself.
-  schema_version: z.number().catch(34),
+  schema_version: z.number().catch(35),
 })
 
 export const adguardYaml = FileHelper.yaml(

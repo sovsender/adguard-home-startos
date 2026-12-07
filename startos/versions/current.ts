@@ -1,18 +1,18 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.107.80:1',
+  version: '1.0.0:0',
   releaseNotes: {
     en_US:
-      'Rebuilt with the latest StartOS SDK and added a recommended setup guide, including StartTunnel, to the instructions',
+      'Update to AdGuard Home 1.0.0, with a redesigned web interface. See the [upstream release notes](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.0).',
     es_ES:
-      'Reconstruido con el SDK de StartOS más reciente y se añadió a las instrucciones una guía de configuración recomendada, incluido StartTunnel',
+      'Actualización a AdGuard Home 1.0.0, con una interfaz web rediseñada. Consulte las [notas de la versión de upstream](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.0).',
     de_DE:
-      'Mit dem neuesten StartOS-SDK neu erstellt und eine empfohlene Einrichtungsanleitung, einschließlich StartTunnel, in die Anleitung aufgenommen',
+      'Update auf AdGuard Home 1.0.0 mit überarbeiteter Weboberfläche. Siehe die [Upstream-Versionshinweise](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.0).',
     pl_PL:
-      'Przebudowano z najnowszym SDK StartOS i dodano do instrukcji zalecany przewodnik konfiguracji, w tym StartTunnel',
+      'Aktualizacja do AdGuard Home 1.0.0 z przeprojektowanym interfejsem webowym. Zobacz [informacje o wydaniu upstream](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.0).',
     fr_FR:
-      "Reconstruit avec le dernier SDK StartOS et ajout d'un guide de configuration recommandé, y compris StartTunnel, aux instructions",
+      "Mise à jour vers AdGuard Home 1.0.0, avec une interface web repensée. Consultez les [notes de version upstream](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.0).",
   },
   migrations: {
     up: async ({ effects }) => {},
