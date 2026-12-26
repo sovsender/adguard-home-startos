@@ -1,7 +1,7 @@
 {
   "name": "adguard-home-startos",
   "dependencies": {
-    "@start9labs/start-sdk": "4.1.0",
+    "@start9labs/start-sdk": "5.0.1",
     "bcryptjs": "2.4.3"
   },
   "overrides": {

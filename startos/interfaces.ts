@@ -60,6 +60,7 @@ export const setInterfaces = sdk.setupInterfaces(async ({ effects }) => {
   // Public DoT must not expose plaintext DNS.
   const dotOrigin = await sdk.MultiHost.of(effects, 'dot').bindPort(dnsPort, {
     protocol: null,
+    transport: 'tcp',
     secure: null,
     preferredExternalPort: dnsPort,
     addSsl: { preferredExternalPort: dotPort, alpn: null },

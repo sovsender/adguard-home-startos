@@ -35,13 +35,13 @@ export const main = sdk.setupMain(async ({ effects }) => {
     { imageId: 'adguard-home' },
     sdk.Mounts.of()
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: 'conf',
         mountpoint: '/opt/adguardhome/conf',
         readonly: false,
       })
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: 'work',
         mountpoint: '/opt/adguardhome/work',
         readonly: false,
